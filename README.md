@@ -11,8 +11,9 @@ Open `index.html` in a modern browser. An internet connection is needed the firs
 ## Game modes
 
 - **Grand Prix:** 3, 5 or 10 laps against nine computer-controlled rivals from different countries
+- **Championship:** four races in sun, rain and night, with points saved between visits
 - **Time trial:** race the ghost of your best lap
-- **Bugesera road tour:** a relaxed drive among moto-taxis, bicycles, buses and roadside spectators
+- **Bugesera road tour:** drive your F1 car among moto-taxis, bicycles, buses and roadside spectators
 
 ## Controls
 
@@ -29,14 +30,20 @@ Open `index.html` in a modern browser. An internet connection is needed the firs
 | Repair damage on or off | 4 |
 | Engine service on or off | 5 |
 | Change camera | C |
+| Look back (hold) | B |
 | Return to the track | R |
 | Sound on or off | M |
 | Pause | P or Esc |
 
 Phones and tablets show touch buttons.
 
+Gamepads work too: left stick steers, right trigger goes, left trigger brakes, A is boost, B or RB drifts, X is turbo, Y changes camera, LB looks back, D-pad up and down fix the engine and wheels, and Start pauses.
+
 ## Features
 
+- Sunny, rain and night races; rain makes the track slippery
+- Coins to collect and a garage with four lasting upgrades
+- Eight awards to unlock
 - Drifting that charges a turbo: hold longer for a bigger one
 - Jump ramps, turbo pads and green repair pads, marked on the minimap
 - Quick engine and wheel repairs while you drive: 3 seconds at reduced power
