@@ -20,6 +20,10 @@ Open `index.html` in a modern browser. An internet connection is needed the firs
 |---|---|
 | Drive | Arrow keys or WASD |
 | Boost | Space |
+| Drift (hold while steering) | Shift or X |
+| Turbo | E |
+| Fix the engine | F |
+| Fix the wheels | G |
 | Call a pit stop | T |
 | Choose soft, medium or hard tyres | 1, 2, 3 |
 | Repair damage on or off | 4 |
@@ -33,6 +37,9 @@ Phones and tablets show touch buttons.
 
 ## Features
 
+- Drifting that charges a turbo: hold longer for a bigger one
+- Jump ramps, turbo pads and green repair pads, marked on the minimap
+- Quick engine and wheel repairs while you drive: 3 seconds at reduced power
 - Pit stops with a crew, tyre choice, repairs and engine service
 - Track limits, collision and wrong-way penalties, and championship points
 - 15 countries to race for
