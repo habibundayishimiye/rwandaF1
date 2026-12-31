@@ -37,7 +37,7 @@ The game fits phones, foldables, tablets, laptops, desktops and ultrawide screen
    - **Who can join:** anyone with the link, or lock the room when all your friends are in.
    - **Race:** 1 to 20 laps, weather, difficulty, and realistic or light crashes.
 4. Everyone writes their name and chooses a country in the room. Cars are painted in the colours of the driver's flag, or you can pick another paint. In a team race, the standings and the name tags above the other cars show each driver's team.
-5. Countries are never shared. Each driver, including the computer drivers, races for a different one. If a country is taken, the room gives you a free one.
+5. You can choose any of 243 countries and territories, with a search box that also knows short names such as USA or UK. Countries are never shared. Each driver, including the computer drivers, races for a different one. If a country is taken, the room gives you a free one.
 6. When your friends are ready, start the race.
 
 In a team race, Kigali (blue) meets Bugesera (yellow), and every driver's points count for their team.
@@ -87,6 +87,10 @@ The computer drivers use different-looking cars too, but their speed depends onl
 | Quick message in a live race | 6, 7, 8, 9 |
 | Pause (a live race keeps running) | P or Esc |
 
+### Steering wheel on laptops and desktops
+
+A steering wheel on the screen turns with your car. In the menu or on the pause screen you can choose its design, put it on the left or right, or turn it off.
+
 ### Phones and tablets
 
 The game shows touch buttons as soon as you touch the screen. Turn the steering wheel with your left thumb, and it springs back when you let go; brake, drift, boost and turbo are under your right thumb. Yellow buttons appear when the engine or wheels need fixing.
@@ -135,4 +139,4 @@ Gamepads work too: left stick steers, right trigger goes, left trigger brakes, A
 
 ## Code
 
-The whole game is in `index.html`: styles, text, track, people, cars, physics, rivals and sound. People, buildings and crowd sounds are all generated in code, with no downloaded models or recordings. The RwF1 logo files are in `logo/`, and `manifest.webmanifest` holds the home screen name and icons. There is no build step. The game uses [Three.js](https://threejs.org) 0.160.0, and [PeerJS](https://peerjs.com) 1.5.4 for live races, loaded only when you open or join a room.
+The whole game is in `index.html`: styles, text, track, people, cars, physics, rivals and sound. People, buildings and crowd sounds are all generated in code, with no downloaded models or recordings. The RwF1 logo files are in `logo/`, and `manifest.webmanifest` holds the home screen name and icons. There is no build step. The game uses [Three.js](https://threejs.org) 0.160.0, flags from [flag-icons](https://github.com/lipis/flag-icons) 7.2.3 (MIT licence, loaded from jsDelivr when needed), and [PeerJS](https://peerjs.com) 1.5.4 for live races, loaded only when you open or join a room.
