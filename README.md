@@ -93,7 +93,7 @@ The game shows touch buttons as soon as you touch the screen. Turn the steering 
 
 You can change these in the menu or on the pause screen:
 
-- **Steering:** a steering wheel, buttons, a slider, or tilting the device. Tilt needs the game to be online (https), and an iPhone or iPad asks for permission first.
+- **Choose your steering:** five steering wheels (Sport, Race, Classic, Rwanda and Rally), buttons, a slider, or tilting the device. The game asks before your first race on a touch screen. Tilt needs the game to be online (https), and an iPhone or iPad asks for permission first.
 - **Steering side:** left or right. The other buttons move to the other side.
 - **Adjust the steering:** change the size, the height, the distance from the edge, and how see-through it is, while you see it on the screen. An option is hidden when the screen has no room for it.
 - **Steering feel:** soft, normal or quick.
