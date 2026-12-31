@@ -12,10 +12,32 @@ Open `index.html` in a modern browser. An internet connection is needed the firs
 
 ## Game modes
 
+- **Live race:** up to ten friends in one race, each on their own device, alone or in two teams
 - **Grand Prix:** 3, 5 or 10 laps against nine computer-controlled rivals from different countries
 - **Championship:** four races in sun, rain and night, with points saved between visits
 - **Time trial:** race the ghost of your best lap
 - **Bugesera road tour:** drive your F1 car among moto-taxis, bicycles, buses and roadside spectators
+
+## Race live with friends
+
+1. Choose **Invite friends**, above **Start** in the menu. You can also find it during a race, on the pause screen and on the results screen. It opens a room for you. (To join with a code, choose **Live race** at the top of the menu.)
+2. Send the invite link, or tell your friends the five-character room code.
+3. Set the race the way you want it:
+   - **Who races:** only invited friends, or friends together with computer drivers. Choose how many computer drivers, up to ten cars in all.
+   - **Teams:** everyone for themselves, or two teams. Put all friends in one team against the computer, or split them. You can move any driver to the other team, and choose the number of computer drivers in each team.
+   - **Who can join:** anyone with the link, or lock the room when all your friends are in.
+   - **Race:** 1 to 20 laps, weather, difficulty, and realistic or light crashes.
+4. Everyone writes their name and chooses a country in the room. Cars are painted in the colours of the driver's flag, or you can pick another paint. In a team race, the standings and the name tags above the other cars show each driver's team.
+5. Countries are never shared. Each driver, including the computer drivers, races for a different one. If a country is taken, the room gives you a free one.
+6. When your friends are ready, start the race.
+
+In a team race, Kigali (blue) meets Bugesera (yellow), and every driver's points count for their team.
+
+- **Friends need to be able to open the game.** An invite link made from a file or from `localhost` works only on your computer. Put the game online first, for example with GitHub Pages.
+- The browsers connect directly to each other. The free public [PeerJS](https://peerjs.com) service introduces them, so players can see each other's network address, as in most direct connections. Only play with people you trust.
+- The room owner's browser runs the race. If the owner leaves, the race ends for everyone.
+- Some school, office and mobile networks block direct connections.
+- Garage upgrades are switched off in live races, so all cars are equal.
 
 ## Controls
 
@@ -35,7 +57,8 @@ Open `index.html` in a modern browser. An internet connection is needed the firs
 | Look back (hold) | B |
 | Return to the track | R |
 | Sound on or off | M |
-| Pause | P or Esc |
+| Quick message in a live race | 6, 7, 8, 9 |
+| Pause (a live race keeps running) | P or Esc |
 
 Phones and tablets show touch buttons.
 
@@ -43,6 +66,8 @@ Gamepads work too: left stick steers, right trigger goes, left trigger brakes, A
 
 ## Features
 
+- Realistic crashes: cars spin, lift, roll and slide, lose wings and wheels, and leave debris. Badly damaged rivals retire, yellow flags warn the others, and marshals put you back on the track
+- A "Light" crash setting for easier racing
 - Six drivers to choose from, and you can give yours a name
 - Crowds with varied faces, hair and clothes who wave, clap, film and jump, and cheer louder when you pass or overtake
 - Detailed F1 cars with a visible driver, halo, steering wheel, sponsors and race numbers
@@ -69,4 +94,4 @@ Gamepads work too: left stick steers, right trigger goes, left trigger brakes, A
 
 ## Code
 
-The whole game is in `index.html`: styles, text, track, people, cars, physics, rivals and sound. People, buildings and crowd sounds are all generated in code, with no downloaded models or recordings. The RwF1 logo files are in `logo/`. There is no build step. The game uses [Three.js](https://threejs.org) 0.160.0.
+The whole game is in `index.html`: styles, text, track, people, cars, physics, rivals and sound. People, buildings and crowd sounds are all generated in code, with no downloaded models or recordings. The RwF1 logo files are in `logo/`. There is no build step. The game uses [Three.js](https://threejs.org) 0.160.0, and [PeerJS](https://peerjs.com) 1.5.4 for live races, loaded only when you open or join a room.
