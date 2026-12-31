@@ -1,5 +1,7 @@
 # Rwanda F1
 
+<img src="logo/rwf1-logo.svg" alt="RwF1 logo" width="320">
+
 A 3D racing game in the browser, inspired by the African Grand Prix planned for Bugesera, Rwanda.
 
 This is an unofficial fan-made game. The track layout is imagined, and the teams, drivers and sponsors are invented.
@@ -41,6 +43,18 @@ Gamepads work too: left stick steers, right trigger goes, left trigger brakes, A
 
 ## Features
 
+- Six drivers to choose from, and you can give yours a name
+- Crowds with varied faces, hair and clothes who wave, clap, film and jump, and cheer louder when you pass or overtake
+- Detailed F1 cars with a visible driver, halo, steering wheel, sponsors and race numbers
+- Pit building, race control tower, covered grandstands, light masts, footbridges and big screens
+- Over 5,000 trees (acacia, eucalyptus, shade trees, banana plants and palms) that sway in the wind, drawn with instancing and three levels of detail
+- Volumetric clouds that drift with the wind and throw moving shadows on the hills and track
+- Three layers of shadow maps: sharp beside the car, wide over the hills (High graphics)
+- Global illumination: light bounces off grass, red soil and track, with soft darkening where things meet
+- Screen reflections on the wet track, car paint and glass, and bloom around bright lights (High graphics)
+- Particles: tyre smoke, red dust, flying soil, rain spray, sparks and turbo flames
+- "Rwanda Grand Prix F1 2031" on boards, walls, bridges and the road itself
+- 3D awards ceremony with trophies, flags, a fanfare, confetti and spray (press Enter to skip)
 - Sunny, rain and night races; rain makes the track slippery
 - Coins to collect and a garage with four lasting upgrades
 - Eight awards to unlock
@@ -55,4 +69,4 @@ Gamepads work too: left stick steers, right trigger goes, left trigger brakes, A
 
 ## Code
 
-Everything is in `index.html`: styles, text, track, cars, physics, rivals and sound. There is no build step. The game uses [Three.js](https://threejs.org) 0.160.0.
+The whole game is in `index.html`: styles, text, track, people, cars, physics, rivals and sound. People, buildings and crowd sounds are all generated in code, with no downloaded models or recordings. The RwF1 logo files are in `logo/`. There is no build step. The game uses [Three.js](https://threejs.org) 0.160.0.
