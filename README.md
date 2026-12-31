@@ -74,11 +74,12 @@ In a team race, Kigali (blue) meets Bugesera (yellow), and every driver's points
 
 ### Phones and tablets
 
-The game shows touch buttons as soon as you touch the screen. Steer with your left thumb; brake, drift, boost and turbo are under your right thumb. Yellow buttons appear on the left when the engine or wheels need fixing.
+The game shows touch buttons as soon as you touch the screen. Turn the steering wheel with your left thumb, and it springs back when you let go; brake, drift, boost and turbo are under your right thumb. Yellow buttons appear when the engine or wheels need fixing.
 
 You can change these in the menu or on the pause screen:
 
-- **Steering:** buttons, a slider, or tilting the device. Tilt needs the game to be online (https), and an iPhone or iPad asks for permission first.
+- **Steering:** a steering wheel, buttons, a slider, or tilting the device. Tilt needs the game to be online (https), and an iPhone or iPad asks for permission first.
+- **Steering feel:** soft, normal or quick.
 - **Gas:** automatic, or by hand with a Go button.
 
 The menu also has a **Full screen** choice, on devices that allow it.
@@ -91,6 +92,8 @@ Gamepads work too: left stick steers, right trigger goes, left trigger brakes, A
 - A "Light" crash setting for easier racing
 - Six drivers to choose from, and you can give yours a name
 - Crowds with varied faces, hair and clothes who wave, clap, film and jump, and cheer louder when you pass or overtake
+- A driver's view with a leather and metal steering wheel, moving hands, and a small screen with shift lights, gear and speed
+- Phones that can vibrate let you feel crashes and rough ground (not on iPhone)
 - Detailed F1 cars with a visible driver, halo, steering wheel, sponsors and race numbers
 - Pit building, race control tower, covered grandstands, light masts, footbridges and big screens
 - Over 5,000 trees (acacia, eucalyptus, shade trees, banana plants and palms) that sway in the wind, drawn with instancing and three levels of detail
