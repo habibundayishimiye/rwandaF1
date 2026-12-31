@@ -49,7 +49,22 @@ In a team race, Kigali (blue) meets Bugesera (yellow), and every driver's points
 - The backup route needs the game to be opened from an `https` address, or from `localhost`. The relays are shared services with no guarantee, so they can sometimes be slow or down.
 - The room owner's browser runs the race. If the owner leaves, the race ends for everyone.
 - A very strict school or office network can block the backup route too.
-- Garage upgrades are switched off in live races, so all cars are equal.
+- Garage upgrades are switched off in live races. Everyone can choose a car model, or the room owner can give everyone the same car.
+
+## Car models
+
+Choose a car in the menu or in the live race room. All cars are free to use, and lap times are close, so pick the one that fits how you drive.
+
+| Car | Best at | Weak at |
+|---|---|---|
+| Ingenzi | Good at everything | Nothing special |
+| Inkuba | Strongest engine and highest top speed | Slides more in corners |
+| Umurabyo | Corners and braking | Slower on the straights |
+| Intare | Strong body, engine and wheels, and tyres that last | Slightly less engine power |
+| Ingwe | Turbo and boost last much longer | Breaks sooner |
+| Izuba | Electric: fast out of slow corners, quick boost recharge | Lower top speed |
+
+The computer drivers use different-looking cars too, but their speed depends only on the difficulty.
 
 ## Controls
 
@@ -79,6 +94,8 @@ The game shows touch buttons as soon as you touch the screen. Turn the steering 
 You can change these in the menu or on the pause screen:
 
 - **Steering:** a steering wheel, buttons, a slider, or tilting the device. Tilt needs the game to be online (https), and an iPhone or iPad asks for permission first.
+- **Steering side:** left or right. The other buttons move to the other side.
+- **Adjust the steering:** change the size, the height, the distance from the edge, and how see-through it is, while you see it on the screen. An option is hidden when the screen has no room for it.
 - **Steering feel:** soft, normal or quick.
 - **Gas:** automatic, or by hand with a Go button.
 
