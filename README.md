@@ -10,6 +10,15 @@ This is an unofficial fan-made game. The track layout is imagined, and the teams
 
 Open `index.html` in a modern browser. An internet connection is needed the first time, because Three.js and the fonts load from a CDN.
 
+## Devices
+
+The game fits phones, foldables, tablets, laptops, desktops and ultrawide screens, upright or sideways. On a phone, sideways gives the widest view.
+
+- The race display, menus and buttons change size with the screen and stay clear of notches and rounded corners.
+- Phones and tablets start with Low graphics. If a race still runs slowly, the game lowers the picture sharpness, then the graphics setting, by itself.
+- On a laptop with a touch screen, touch shows the buttons and a driving key hides them.
+- Once the game is online, you can add it to a phone's home screen and open it like an app. An internet connection is still needed.
+
 ## Game modes
 
 - **Live race:** up to ten friends in one race, each on their own device, alone or in two teams
@@ -34,9 +43,12 @@ Open `index.html` in a modern browser. An internet connection is needed the firs
 In a team race, Kigali (blue) meets Bugesera (yellow), and every driver's points count for their team.
 
 - **Friends need to be able to open the game.** An invite link made from a file or from `localhost` works only on your computer. Put the game online first, for example with GitHub Pages.
-- The browsers connect directly to each other. The free public [PeerJS](https://peerjs.com) service introduces them, so players can see each other's network address, as in most direct connections. Only play with people you trust.
+- Friends can be on different Wi-Fi or mobile networks. Everyone needs the same version of the game.
+- The game first tries a direct connection between the browsers, which is the fastest. The free public [PeerJS](https://peerjs.com) service introduces them, and players can see each other's network address. Only play with people you trust.
+- If a network blocks direct connections, the game switches to a backup route by itself. Messages then pass through a free public relay ([HiveMQ](https://www.hivemq.com), or [EMQX](https://www.emqx.com) as a second choice), encrypted with a key made from the room code. Anyone who has the code can read them. This route adds some delay, often a few tenths of a second.
+- The backup route needs the game to be opened from an `https` address, or from `localhost`. The relays are shared services with no guarantee, so they can sometimes be slow or down.
 - The room owner's browser runs the race. If the owner leaves, the race ends for everyone.
-- Some school, office and mobile networks block direct connections.
+- A very strict school or office network can block the backup route too.
 - Garage upgrades are switched off in live races, so all cars are equal.
 
 ## Controls
@@ -60,7 +72,16 @@ In a team race, Kigali (blue) meets Bugesera (yellow), and every driver's points
 | Quick message in a live race | 6, 7, 8, 9 |
 | Pause (a live race keeps running) | P or Esc |
 
-Phones and tablets show touch buttons.
+### Phones and tablets
+
+The game shows touch buttons as soon as you touch the screen. Steer with your left thumb; brake, drift, boost and turbo are under your right thumb. Yellow buttons appear on the left when the engine or wheels need fixing.
+
+You can change these in the menu or on the pause screen:
+
+- **Steering:** buttons, a slider, or tilting the device. Tilt needs the game to be online (https), and an iPhone or iPad asks for permission first.
+- **Gas:** automatic, or by hand with a Go button.
+
+The menu also has a **Full screen** choice, on devices that allow it.
 
 Gamepads work too: left stick steers, right trigger goes, left trigger brakes, A is boost, B or RB drifts, X is turbo, Y changes camera, LB looks back, D-pad up and down fix the engine and wheels, and Start pauses.
 
@@ -94,4 +115,4 @@ Gamepads work too: left stick steers, right trigger goes, left trigger brakes, A
 
 ## Code
 
-The whole game is in `index.html`: styles, text, track, people, cars, physics, rivals and sound. People, buildings and crowd sounds are all generated in code, with no downloaded models or recordings. The RwF1 logo files are in `logo/`. There is no build step. The game uses [Three.js](https://threejs.org) 0.160.0, and [PeerJS](https://peerjs.com) 1.5.4 for live races, loaded only when you open or join a room.
+The whole game is in `index.html`: styles, text, track, people, cars, physics, rivals and sound. People, buildings and crowd sounds are all generated in code, with no downloaded models or recordings. The RwF1 logo files are in `logo/`, and `manifest.webmanifest` holds the home screen name and icons. There is no build step. The game uses [Three.js](https://threejs.org) 0.160.0, and [PeerJS](https://peerjs.com) 1.5.4 for live races, loaded only when you open or join a room.

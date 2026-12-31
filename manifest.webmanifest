@@ -1,0 +1,16 @@
+{
+  "name": "Rwanda F1",
+  "short_name": "Rwanda F1",
+  "description": "A fan-made 3D racing game in the hills of Bugesera, Rwanda.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#06281c",
+  "theme_color": "#06281c",
+  "icons": [
+    {"src": "logo/rwf1-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "logo/rwf1-180.png", "sizes": "180x180", "type": "image/png"},
+    {"src": "logo/rwf1-icon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}
