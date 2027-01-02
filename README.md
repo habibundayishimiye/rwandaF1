@@ -27,9 +27,24 @@ The game fits phones, foldables, tablets, laptops, desktops and ultrawide screen
 
 - **Live race:** up to ten friends in one race, each on their own device, alone or in two teams
 - **Grand Prix:** 3, 5 or 10 laps against nine computer-controlled rivals from different countries
-- **Championship:** four races in sun, rain and night, with points saved between visits
-- **Time trial:** race the ghost of your best lap
-- **Bugesera road tour:** drive your F1 car among moto-taxis, bicycles, buses and roadside spectators
+- **Championship:** six races, one in every city, in sun, rain and night, with points saved between visits
+- **Time trial:** race the ghost of your best lap; every city keeps its own best time
+- **Road tour:** choose a city and drive your F1 car among moto-taxis, bicycles, buses and roadside spectators
+
+## Cities
+
+Choose the city in the menu, or in the room before a live race. Each one has its own circuit, streets, landmarks and hills.
+
+| City | What you see |
+| --- | --- |
+| Bugesera | Rolling hills, the airport and the great dome |
+| Kigali | Glass towers, palm trees and a convention centre that lights up at night |
+| Rubavu | The shore of Lake Kivu, boats, a lakeside hotel and a volcano that glows at night |
+| Rusizi (Kamembe) | Lake Kivu with its islands, a port, a twin-tower church and steep streets |
+| Huye | A long main street, tall araucaria trees, a stadium and a brick university |
+| Muhanga | Curving hill roads, a brick church, a bus park, a market and an earth football pitch |
+
+The cities are drawn for the game and inspired by the real places. They are not exact maps.
 
 ## Race live with friends
 
