@@ -82,14 +82,32 @@ The computer drivers use different-looking cars too, but their speed depends onl
 | Repair damage on or off | 4 |
 | Engine service on or off | 5 |
 | Change camera | C |
+| Map: whole track or close up | N, or click the map |
 | Look back (hold) | B |
 | Return to the track | R |
 | Hide or show the keys on the screen | H |
 | Sound on or off | M |
-| Quick message in a live race | 6, 7, 8, 9 |
+| Quick messages | 6, 7, 8, 9 |
+| Emojis | 0, Y, U, I, O |
 | Pause (a live race keeps running) | P or Esc |
 
 On a computer, a panel shows every key as a button during the race: press the key or click the button. A short click on Go keeps the gas on until you click it again or brake, so the mouse is free to steer. The repair buttons turn orange when the engine or wheels need fixing. Small windows show fewer buttons. Short tips also appear when they help, for example when to hold a key for boost. They use the button names on phones and the gamepad names when a gamepad is connected.
+
+### Messages, emojis and laughs
+
+All nine message buttons stay on the screen during the race. Press the key shown on a button, or click or tap it: the message appears at the top of the screen and its own sound plays, louder than the engine. The Messages button hides or shows them. In a live race all players see it; against the computer, a rival near you often answers.
+
+When you do something amazing (a long jump, the best drift, a pass, taking the lead, your fastest lap or a win), emojis fly up and the fans laugh and cheer. In a live race, the other players see and hear it too. All sounds are made in code, and M turns them off.
+
+Players in a live race need the same version of the game, so everybody should reload the page after an update.
+
+### Live race table
+
+During a Grand Prix, the table on the left shows every car's place, speed, and distance and time from you. ▲ means the car is in front of you, ▼ behind you. Green means you are catching the car in front; orange means the car behind is catching you. A row flashes green or red when a car gains or loses a place. Phones show only the car in front and the car behind.
+
+### Map
+
+You are the large yellow arrow, which points where you drive. Every other car is a disc in its own colour with its race position. In a live race, friends have a white ring and their name. Press N, or click or tap the map, to switch between the whole track and a close view that turns with you. A red ring flashes around a car that has crashed.
 
 ### Steering wheel on laptops and desktops
 
