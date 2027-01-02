@@ -117,6 +117,14 @@ For the amazing moments, emojis fly up and the fans laugh and cheer. In a live r
 
 Players in a live race need the same version of the game, so everybody should reload the page after an update.
 
+### Driver profile
+
+The card at the top of the menu shows your driver's face, with **−** and **+** to set the age. **Edit driver** sets age (6 to 85), height, racing experience, skin, hair, glasses and beard, with a live picture. Age changes the driver: children are smaller, older drivers get grey hair and wrinkles. Experience (Beginner, Some races, Skilled, Expert) picks the driving help and how strong the rivals are; you can still change both by hand. In a live race the other players see your looks and your experience, but never your age or height: those stay on your device.
+
+### Lap winners and race awards
+
+In a Grand Prix, a large banner with the driver's face shows who won each lap: the first car across the line, with its lap time. A panel stays on the screen during the race with the lap winners, who leads this lap, and who holds each award right now. On phones it shows them one at a time. New fastest laps, and a player's best jump or drift so far, are announced too. After the ceremony, the results list every lap winner and six awards: fastest lap, most passes, longest jump, best drift, top speed and best comeback (most places gained from the start). Computer drivers can win too, except for drifts. In a live race, the room owner's game decides, so everyone sees the same winners.
+
 ### Live race table
 
 During a Grand Prix, the table on the left shows every car's place, speed, and distance and time from you. ▲ means the car is in front of you, ▼ behind you. Green means you are catching the car in front; orange means the car behind is catching you. A row flashes green or red when a car gains or loses a place. Phones show only the car in front and the car behind.
