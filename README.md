@@ -42,7 +42,7 @@ The game fits phones, foldables, tablets, laptops, desktops and ultrawide screen
 
 In a team race, Kigali (blue) meets Bugesera (yellow), and every driver's points count for their team.
 
-- **Friends need to be able to open the game.** An invite link made from a file or from `localhost` works only on your computer. Put the game online first, for example with GitHub Pages.
+- **Friends open the game online.** The game is at https://rwandaf1.vercel.app. If you play from a file or from `localhost`, the invite link still uses that address, so your friends can join you. If the game moves, change `ONLINE` in `index.html`.
 - Friends can be on different Wi-Fi or mobile networks. Everyone needs the same version of the game.
 - The game first tries a direct connection between the browsers, which is the fastest. The free public [PeerJS](https://peerjs.com) service introduces them, and players can see each other's network address. Only play with people you trust.
 - If a network blocks direct connections, the game switches to a backup route by itself. Messages then pass through a free public relay ([HiveMQ](https://www.hivemq.com), or [EMQX](https://www.emqx.com) as a second choice), encrypted with a key made from the room code. Anyone who has the code can read them. This route adds some delay, often a few tenths of a second.
