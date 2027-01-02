@@ -42,6 +42,7 @@ The game fits phones, foldables, tablets, laptops, desktops and ultrawide screen
 
 In a team race, Kigali (blue) meets Bugesera (yellow), and every driver's points count for their team.
 
+- **Chat while you wait.** Under the list of drivers, write to everyone in **Group**, or choose a driver's name (or 💬 in the list) for a private chat. A red number shows new messages. You can mute a driver in their private chat. Messages are plain text, up to 160 letters, and are never saved: they disappear when you leave the room. Private messages are shown only to the two drivers, but they travel through the room owner's game. The words the admin blocks for names become `***` in the chat too.
 - **Friends open the game online.** The game is at https://rwandaf1.vercel.app. If you play from a file or from `localhost`, the invite link still uses that address, so your friends can join you. If the game moves, change `ONLINE` in `index.html`.
 - Friends can be on different Wi-Fi or mobile networks. Everyone needs the same version of the game.
 - The game first tries a direct connection between the browsers, which is the fastest. The free public [PeerJS](https://peerjs.com) service introduces them, and players can see each other's network address. Only play with people you trust.
