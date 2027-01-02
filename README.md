@@ -70,7 +70,8 @@ The computer drivers use different-looking cars too, but their speed depends onl
 
 | Action | Key |
 |---|---|
-| Drive | Arrow keys or WASD |
+| Go, brake and reverse | W and S, or ↑ and ↓ |
+| Steer left and right | A and D, or ← and → |
 | Boost | Space |
 | Drift (hold while steering) | Shift or X |
 | Turbo | E |
