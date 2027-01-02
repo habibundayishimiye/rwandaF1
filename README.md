@@ -83,9 +83,12 @@ The computer drivers use different-looking cars too, but their speed depends onl
 | Change camera | C |
 | Look back (hold) | B |
 | Return to the track | R |
+| Hide or show the keys on the screen | H |
 | Sound on or off | M |
 | Quick message in a live race | 6, 7, 8, 9 |
 | Pause (a live race keeps running) | P or Esc |
+
+On a computer, a panel shows every key as a button during the race: press the key or click the button. A short click on Go keeps the gas on until you click it again or brake, so the mouse is free to steer. The repair buttons turn orange when the engine or wheels need fixing. Small windows show fewer buttons. Short tips also appear when they help, for example when to hold a key for boost. They use the button names on phones and the gamepad names when a gamepad is connected.
 
 ### Steering wheel on laptops and desktops
 
