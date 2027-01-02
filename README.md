@@ -97,7 +97,21 @@ On a computer, a panel shows every key as a button during the race: press the ke
 
 All nine message buttons stay on the screen during the race. Press the key shown on a button, or click or tap it: the message appears at the top of the screen and its own sound plays, louder than the engine. The Messages button hides or shows them. In a live race all players see it; against the computer, a rival near you often answers.
 
-When you do something amazing (a long jump, the best drift, a pass, taking the lead, your fastest lap or a win), emojis fly up and the fans laugh and cheer. In a live race, the other players see and hear it too. All sounds are made in code, and M turns them off.
+The same messages also come by themselves, with their sounds, while their button lights up:
+
+| Moment | Message |
+|---|---|
+| The race starts | 🍀 Good luck! |
+| You pass a car | 👏 Nice move! |
+| You pass a car with turbo or boost | 😂 Haha! |
+| You jump for 0.8 seconds or more | 😮 Wow! |
+| A strong drift, or your fastest lap | 🔥 On fire! |
+| You take the lead, or win | ❤️ Love it! |
+| You touch another car | 🙏 Sorry! |
+| You crash | 😭 Oh no! |
+| You finish | 🏁 Good race! |
+
+For the amazing moments, emojis fly up and the fans laugh and cheer. In a live race, the other players see and hear them too. All sounds are made in code, and M turns them off.
 
 Players in a live race need the same version of the game, so everybody should reload the page after an update.
 
