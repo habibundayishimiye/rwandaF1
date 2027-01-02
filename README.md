@@ -128,14 +128,54 @@ Gamepads work too: left stick steers, right trigger goes, left trigger brakes, A
 - Sunny, rain and night races; rain makes the track slippery
 - Coins to collect and a garage with four lasting upgrades
 - Eight awards to unlock
+- Three ways to drive, in the menu and on the pause screen: Automatic (the car drives), Hybrid (you steer, the car brakes for corners and helps you stay on the road) and Manual (you do everything, with a Brake sign before corners)
+- A 20 m wide track, strong cornering grip, and a car that slowly repairs itself when you drive cleanly
 - Drifting that charges a turbo: hold longer for a bigger one
 - Jump ramps, turbo pads and green repair pads, marked on the minimap
 - Quick engine and wheel repairs while you drive: 3 seconds at reduced power
 - Pit stops with a crew, tyre choice, repairs and engine service
 - Track limits, collision and wrong-way penalties, and championship points
-- 15 countries to race for
+- 243 countries and territories to race for, with a search box
 - English and Kinyarwanda
 - High and Low graphics settings
+
+## See how many people play
+
+Sign in to the admin page (below). Before the login service is set up, add `#stats` to the end of the game's address instead. The page shows who is online and racing now, the total players, visits and races, and the last seven days.
+
+- A "player" is one browser on one device. The same person on a phone and a laptop counts as two, and clearing the browser's data counts them again.
+- Games opened on `localhost` are left out of the totals, but do show under "Online now".
+- No names, countries or ids are saved. Totals are kept in the login service's database, or by [Abacus](https://abacus.jasoncameron.dev), a free public counter, until that is set up. "Online now" uses the same public relays as live races. Like any website, these services can see a player's network address.
+- Browsers that ask not to be tracked (Do Not Track or Global Privacy Control) are not counted.
+- Someone could add false counts, so treat the numbers as a good guide, not as proof. On `#stats`, anyone who knows the address can see them, and a counter that nobody uses for about five months is deleted.
+
+## Admin page
+
+Open `admin.html` next to the game, for example `https://your-site/admin.html`, to control the game for all players:
+
+- open or close the game, with a message
+- show news in the menu
+- switch live races, Grand Prix, championship, time trial and road tour on or off
+- set laps, difficulty, weather and damage for everyone, and how many coins a race pays
+- switch cars off or change their engine power, and rename the computer drivers
+- choose the language and country new players start with, and block words in live race names
+- see the player numbers, and bring back earlier settings
+
+**Signing in.** The admin page has sign in, sign up and forgot password. [Supabase](https://supabase.com) keeps the accounts and sends the emails. Someone who signs up can do nothing until the owner lets them in under **People**. Owners and admins also type a 6-number code from an authenticator app on their phone. Closing the page signs you out, and so does leaving it for 15 minutes.
+
+**How it works.** The settings, the counters and the list of changes are in the Supabase database. The rules in `setup.sql` check every request on the server: players can only read the settings and add one to a counter. Open games look for new settings every three minutes, and changes wait until a player is back in the menu. The page cannot remove a player from a race that is running: only the room owner can do that. The game runs in each player's browser, so a skilled person could get around these settings on their own device, or add false counts.
+
+**Setting it up.**
+
+1. Create a Supabase project and run `setup.sql` in its SQL editor.
+2. Run the last line of that file with the owner's email. Do not save the email in this repository.
+3. Under Authentication, keep **Confirm email** on, set the minimum password length to 12, turn on authenticator app codes, and add the address of `admin.html` to the redirect URLs.
+4. Put the project address and its **publishable** (or anon) key in `login.json`. That key is made to be public. Never put the secret or service_role key there.
+5. Sign up on the admin page with the owner's email.
+
+**Practice login on your own computer.** Run `node dev/login-server.mjs` and serve the game on port 8264. The first run makes practice accounts with random passwords in `dev/seed-logins.json`, which git ignores. They work only on that computer, and everything is forgotten when the program stops.
+
+Until `login.json` is filled in, nobody can sign in and the game uses its usual settings. The numbers are then on the `#stats` page; afterwards they are only on the admin page.
 
 ## Code
 
