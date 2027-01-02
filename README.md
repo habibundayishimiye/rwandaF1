@@ -17,6 +17,10 @@ The game fits phones, foldables, tablets, laptops, desktops and ultrawide screen
 - The race display, menus and buttons change size with the screen and stay clear of notches and rounded corners.
 - Phones and tablets start with Low graphics. If a race still runs slowly, the game lowers the picture sharpness, then the graphics setting, by itself.
 - On a laptop with a touch screen, touch shows the buttons and a driving key hides them.
+- **The full player list on phones and tablets:** position, name, distance and time for every player, and speed where there is room. On a sideways phone it has two columns.
+- **The boxes place themselves:** the game measures the free space, so the list, map, times and winners never cover the buttons or the wheel, on either side.
+- **Your own screen:** in the menu or the pause window, show all players, only the nearest or none; switch the map, times, winners and messages on or off; and choose small, normal or large boxes. **Pause → Move the boxes** lets you drag them. The game remembers your choices for upright and sideways separately.
+- A phone-sized window on a computer also gets the phone layout.
 - Once the game is online, you can add it to a phone's home screen and open it like an app. An internet connection is still needed.
 
 ## Game modes
